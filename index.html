@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limbermaq | Máquinas, Motores e Ferramentas em Charqueadas - RS</title>
+    <meta name="description" content="Limbermaq Maquinas e Motores LTDA. Há 17 anos em Charqueadas - RS. Motosserras, motores, ferramentas e equipamentos. Ligue (51) 3057-3101.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para Ícones Visíveis e Interativos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Fixo com Navegação -->
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo">
+                <a href="#home">
+                    <i class="fa-solid fa-gear fa-spin"></i> 
+                    <span>LIMBERMAQ</span>
+                </a>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home"><i class="fa-solid fa-house"></i> Início</a></li>
+                    <li><a href="#produtos"><i class="fa-solid fa-box-open"></i> Produtos</a></li>
+                    <li><a href="#sobre"><i class="fa-solid fa-building"></i> Empresa</a></li>
+                    <li><a href="#contato"><i class="fa-solid fa-envelope"></i> Contato</a></li>
+                    <li><a href="#privacidade" class="btn-privacidade"><i class="fa-solid fa-shield-halved"></i> Privacidade</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-icon" id="cartBtn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge-hero"><i class="fa-solid fa-star"></i> Desde 2009</span>
+                <h1>Sua Loja de <span class="destaque">Máquinas e Motores</span> no Rio Grande do Sul</h1>
+                <p>A Limbermaq é referência em Charqueadas e região. Encontre motosserras, motores, ferramentas e equipamentos com a qualidade e o suporte que você precisa.</p>
+                <div class="hero-botoes">
+                    <a href="#produtos" class="btn btn-primary"><i class="fa-solid fa-search"></i> Ver Produtos</a>
+                    <a href="#contato" class="btn btn-secondary"><i class="fa-brands fa-whatsapp"></i> Falar com Vendedor</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <i class="fa-solid fa-calendar-check"></i>
+                        <strong>17+</strong> Anos
+                    </div>
+                    <div class="stat-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Charqueadas</strong> RS
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Ícone grande ilustrativo para performance -->
+                <div class="icon-display">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <i class="fa-solid fa-bolt"></i>
+                    <i class="fa-solid fa-cog"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Confiança / Diferenciais -->
+    <section class="trust-bar">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <div>
+                    <h4>Entrega Regional</h4>
+                    <p>Charqueadas e região</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <h4>Suporte Técnico</h4>
+                    <p>Especialistas à disposição</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <h4>Garantia de Fábrica</h4>
+                    <p>Produtos originais</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <i class="fa-solid fa-credit-card"></i>
+                <div>
+                    <h4>Pagamento Facilitado</h4>
+                    <p>Consulte condições</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Produtos (Grid Interativo) -->
+    <section id="produtos" class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-boxes-stacked"></i> Nossos Produtos</h2>
+                <p>Equipamentos selecionados para construção, jardinagem, agricultura e indústria.</p>
+            </div>
+            
+            <!-- Filtros -->
+            <div class="filtros" id="filtros">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="motosserra">Motosserras</button>
+                <button class="filtro-btn" data-filter="motor">Motores</button>
+                <button class="filtro-btn" data-filter="ferramenta">Ferramentas</button>
+            </div>
+
+            <div class="produtos-grid" id="produtosGrid">
+                <!-- Os produtos serão injetados via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre a Empresa -->
+    <section id="sobre" class="section-padding">
+        <div class="container sobre-grid">
+            <div class="sobre-texto">
+                <h2><i class="fa-solid fa-industry"></i> Sobre a Limbermaq</h2>
+                <p>A <strong>Limbermaq Maquinas e Motores LTDA</strong> atua no mercado desde 2009, construindo uma história de solidez e confiança no Rio Grande do Sul.</p>
+                <p>Localizada em Charqueadas, nossa loja oferece uma ampla variedade de produtos para os setores comercial, industrial e doméstico. Nosso compromisso é fornecer não apenas equipamentos de qualidade, mas também o conhecimento técnico necessário para que você faça a escolha certa.</p>
+                
+                <div class="info-empresa">
+                    <div class="info-item">
+                        <i class="fa-solid fa-id-card"></i>
+                        <div>
+                            <strong>CNPJ:</strong> 08.796.321/0002-37
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-calendar"></i>
+                        <div>
+                            <strong>Fundação:</strong> 09/02/2009
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-map-pin"></i>
+                        <div>
+                            <strong>Endereço:</strong> Av. Cruz de Malta, 1946 - Centro, Charqueadas - RS
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="sobre-destaque">
+                <div class="card-destaque">
+                    <i class="fa-solid fa-award"></i>
+                    <h3>Qualidade Limbermaq</h3>
+                    <p>Trabalhamos com as melhores marcas do mercado para garantir durabilidade e desempenho.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header text-white">
+                <h2><i class="fa-solid fa-phone-volume"></i> Fale Conosco</h2>
+                <p>Estamos prontos para atender você.</p>
+            </div>
+            <div class="contato-grid">
+                <div class="contato-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Telefones</h3>
+                    <p>(51) 3057-3101</p>
+                    <p>(51) 3658-0718</p>
+                </div>
+                <div class="contato-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>E-mail</h3>
+                    <p>limbermaq@terra.com.br</p>
+                </div>
+                <div class="contato-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Endereço</h3>
+                    <p>Av. Cruz de Malta, 1946</p>
+                    <p>Centro - Charqueadas/RS</p>
+                    <p>CEP: 96745-970</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POLÍTICA DE PRIVACIDADE (Otimizada para Google Ads) -->
+    <section id="privacidade" class="section-padding bg-light">
+        <div class="container">
+            <div class="privacidade-content">
+                <h2><i class="fa-solid fa-shield-halved"></i> Política de Privacidade</h2>
+                <p><em>Última atualização: 07 de Dezembro de 2026</em></p>
+
+                <p>A <strong>Limbermaq Maquinas e Motores LTDA</strong>, inscrita no CNPJ sob o nº 08.796.321/0002-37, com sede na Avenida Cruz de Malta, 1946, Centro, Charqueadas/RS, valoriza a privacidade e a segurança dos dados de seus clientes e visitantes. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos suas informações, em conformidade com a Lei Geral de Proteção de Dados (LGPD) e com as diretrizes do Google Ads.</p>
+
+                <h3>1. Coleta de Informações</h3>
+                <p>Coletamos informações que você nos fornece voluntariamente ao entrar em contato conosco por telefone, e-mail ou formulários em nosso site. Isso pode incluir: nome, endereço de e-mail, número de telefone e detalhes sobre o seu interesse em nossos produtos (como motosserras, motores e ferramentas).</p>
+                <p>Além disso, podemos coletar automaticamente informações técnicas não pessoais, como tipo de navegador, dispositivo de acesso e páginas visitadas, por meio de cookies e tecnologias similares.</p>
+
+                <h3>2. Uso das Informações</h3>
+                <p>Utilizamos suas informações para:</p>
+                <ul>
+                    <li>Responder a solicitações de orçamento e dúvidas sobre produtos;</li>
+                    <li>Processar e acompanhar pedidos;</li>
+                    <li>Melhorar nosso site e a experiência do usuário;</li>
+                    <li>Enviar comunicações de marketing (caso você tenha optado por receber);</li>
+                    <li>Cumprir obrigações legais e regulatórias.</li>
+                </ul>
+
+                <h3>3. Google Ads e Remarketing</h3>
+                <p>Este site utiliza o Google Ads e pode utilizar a funcionalidade de remarketing. Isso significa que podemos exibir anúncios para você em sites de terceiros (incluindo o Google) após você ter visitado nosso site.</p>
+                <p>Para isso, fornecedores terceiros, incluindo o Google, usam cookies para veicular anúncios com base em visitas anteriores do usuário ao nosso site. O uso de cookies de publicidade permite que o Google e seus parceiros veiculem anúncios para nossos usuários com base na visita ao nosso site e/ou em outros sites na Internet.</p>
+                <p>Você pode desativar a publicidade personalizada acessando as <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de Anúncios do Google</a>. Alternativamente, você pode desativar o uso de cookies de terceiros para publicidade personalizada acessando <a href="https://www.aboutads.info" target="_blank" rel="noopener">www.aboutads.info</a>.</p>
+
+                <h3>4. Cookies e Tecnologias Similares</h3>
+                <p>Utilizamos cookies para melhorar sua experiência, lembrar preferências e analisar o tráfego do site. Você pode configurar seu navegador para recusar cookies, mas isso pode afetar a funcionalidade de algumas partes do site.</p>
+
+                <h3>5. Compartilhamento de Dados</h3>
+                <p>Não vendemos, alugamos ou comercializamos seus dados pessoais. Podemos compartilhar informações com prestadores de serviços terceirizados (como plataformas de e-mail marketing ou serviços de análise) que nos auxiliam na operação do site e na comunicação com você, sempre sob rigorosos contratos de confidencialidade. Também podemos divulgar informações quando exigido por lei.</p>
+
+                <h3>6. Segurança dos Dados</h3>
+                <p>Adotamos medidas de segurança técnicas e administrativas para proteger seus dados contra acessos não autorizados, perda ou alteração. No entanto, nenhum método de transmissão pela Internet é 100% seguro, e não podemos garantir segurança absoluta.</p>
+
+                <h3>7. Seus Direitos (LGPD)</h3>
+                <p>Você tem o direito de solicitar o acesso, correção, eliminação ou portabilidade dos seus dados pessoais. Para exercer esses direitos, entre em contato conosco pelo e-mail: <strong>limbermaq@terra.com.br</strong>.</p>
+
+                <h3>8. Contato do Encarregado (DPO)</h3>
+                <p>Para questões relacionadas à privacidade e proteção de dados, entre em contato através do e-mail acima ou pelo telefone (51) 3057-3101.</p>
+
+                <p class="nota-privacidade"><i class="fa-solid fa-circle-info"></i> Esta política pode ser atualizada periodicamente. Recomendamos que você a revise regularmente para se manter informado.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3><i class="fa-solid fa-gear"></i> LIMBERMAQ</h3>
+                <p>Máquinas e Motores LTDA</p>
+                <p>CNPJ: 08.796.321/0002-37</p>
+                <p>Desde 2009</p>
+            </div>
+            <div class="footer-col">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="#home">Início</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Atendimento</h3>
+                <p><i class="fa-solid fa-phone"></i> (51) 3057-3101</p>
+                <p><i class="fa-solid fa-phone"></i> (51) 3658-0718</p>
+                <p><i class="fa-solid fa-envelope"></i> limbermaq@terra.com.br</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Limbermaq Maquinas e Motores LTDA. Todos os direitos reservados. | <a href="#privacidade">Política de Privacidade</a></p>
+        </div>
+    </footer>
+
+    <!-- Modal do Carrinho (Simples) -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2><i class="fa-solid fa-cart-shopping"></i> Seu Carrinho</h2>
+            <div id="cartItems">
+                <p class="empty-cart">Seu carrinho está vazio.</p>
+            </div>
+            <div class="cart-total">
+                <strong>Total: R$ <span id="cartTotal">0,00</span></strong>
+            </div>
+            <button class="btn btn-primary" id="finalizarBtn"><i class="fa-brands fa-whatsapp"></i> Solicitar Orçamento via WhatsApp</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
